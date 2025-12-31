@@ -6,47 +6,22 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="eea71bf9-f30a-420d-9ae4-e2138ae472a0" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AdvertisementWebApi.sln" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AdvertisementWebApi/AdvertisementWebApi.csproj" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AdvertisementWebApi/AdvertisementWebApi.http" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AdvertisementWebApi/AutoMapper/MapperProfile.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AdvertisementWebApi/Common/Roles.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AdvertisementWebApi/Controllers/AccountController.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AdvertisementWebApi/Controllers/AdvertisementController.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AdvertisementWebApi/Controllers/CategoryController.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AdvertisementWebApi/DTOs/ChangePasswordDto.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AdvertisementWebApi/DTOs/CreateAdvertisementDTO.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AdvertisementWebApi/DTOs/CreateCategoryDTO.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AdvertisementWebApi/DTOs/EmailConfiguration.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AdvertisementWebApi/DTOs/ForgotPasswordDto.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AdvertisementWebApi/DTOs/LoginDto.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AdvertisementWebApi/DTOs/MessageDto.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AdvertisementWebApi/DTOs/RegisterDto.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AdvertisementWebApi/DTOs/ResetPasswordDto.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AdvertisementWebApi/DTOs/UpdateAdvertisementDTO.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AdvertisementWebApi/DTOs/UpdateCategoryDTO.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AdvertisementWebApi/DTOs/UserRoleDto.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AdvertisementWebApi/Data/DataContext.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AdvertisementWebApi/Entities/Advertisement.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AdvertisementWebApi/Entities/BaseEntity.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AdvertisementWebApi/Entities/Category.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AdvertisementWebApi/Entities/User.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AdvertisementWebApi/Interfaces/IAccountService.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AdvertisementWebApi/Interfaces/IAdvertisementService.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AdvertisementWebApi/Interfaces/ICategoryService.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AdvertisementWebApi/Interfaces/IEmailService.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AdvertisementWebApi/Program.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AdvertisementWebApi/Properties/launchSettings.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AdvertisementWebApi/Responses/Response.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AdvertisementWebApi/Seed/Seed.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AdvertisementWebApi/Services/AccountService.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AdvertisementWebApi/Services/AdvertisementService.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AdvertisementWebApi/Services/CategoryService.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AdvertisementWebApi/Services/EmailService.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AdvertisementWebApi/appsettings.Development.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AdvertisementWebApi/appsettings.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/global.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/AdvertisementWebApi/Job/SimpleWorker.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/AdvertisementWebApi/Job/WorkerWithQuartz.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/AdvertisementWebApi/Job/WorkerWithTimer.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/AdvertisementWebApi/Workers/AdvertisementDeactivateService.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.AdvertisementWebApi/.idea/dataSources.local.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.AdvertisementWebApi/.idea/dataSources.local.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.AdvertisementWebApi/.idea/dataSources/a9982e32-7834-4268-a726-db42894aedff.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.AdvertisementWebApi/.idea/dataSources/a9982e32-7834-4268-a726-db42894aedff.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.AdvertisementWebApi/.idea/sqldialects.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.AdvertisementWebApi/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.AdvertisementWebApi/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AdvertisementWebApi/AdvertisementWebApi.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/AdvertisementWebApi/AdvertisementWebApi.csproj" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AdvertisementWebApi/Data/DataContext.cs" beforeDir="false" afterPath="$PROJECT_DIR$/AdvertisementWebApi/Data/ApplicationDbContext.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AdvertisementWebApi/Entities/Advertisement.cs" beforeDir="false" afterPath="$PROJECT_DIR$/AdvertisementWebApi/Entities/Advertisement.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AdvertisementWebApi/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/AdvertisementWebApi/Program.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AdvertisementWebApi/Seed/Seed.cs" beforeDir="false" afterPath="$PROJECT_DIR$/AdvertisementWebApi/Seed/Seed.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AdvertisementWebApi/Services/AdvertisementService.cs" beforeDir="false" afterPath="$PROJECT_DIR$/AdvertisementWebApi/Services/AdvertisementService.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AdvertisementWebApi/Services/CategoryService.cs" beforeDir="false" afterPath="$PROJECT_DIR$/AdvertisementWebApi/Services/CategoryService.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AdvertisementWebApi/appsettings.json" beforeDir="false" afterPath="$PROJECT_DIR$/AdvertisementWebApi/appsettings.json" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -59,12 +34,26 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;B-I5m&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/B-I5m/AdvertisementApi.git&quot;,
+    &quot;accountId&quot;: &quot;af0001c6-90cb-4a08-8b3f-eda34d80f4f8&quot;
+  }
+}</component>
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/AdvertisementWebApi/Common/Roles.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/AdvertisementWebApi/Workers/AdvertisementDeactivateService.cs" root0="FORCE_HIGHLIGHTING" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 0
-}]]></component>
+  <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
   <component name="ProjectId" id="37FrTfec4blB4uDDrnSmwjV5Rn3" />
   <component name="ProjectLevelVcsManager">
     <ConfirmationsSetting value="2" id="Add" />
@@ -73,23 +62,25 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    ".NET Launch Settings Profile.AdvertisementWebApi: http.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "master",
-    "settings.editor.selected.configurable": "CodeLensConfigurable",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;.NET Launch Settings Profile.AdvertisementWebApi: http.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;CodeLensConfigurable&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   },
-  "keyToStringList": {
-    "DatabaseDriversLRU": [
-      "postgresql"
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;postgresql&quot;
     ]
   }
-}]]></component>
+}</component>
   <component name="RunManager" selected=".NET Launch Settings Profile.AdvertisementWebApi: http">
     <configuration name="AdvertisementWebApi: http" type="LaunchSettings" factoryName=".NET Launch Settings Profile">
       <option name="LAUNCH_PROFILE_PROJECT_FILE_PATH" value="$PROJECT_DIR$/AdvertisementWebApi/AdvertisementWebApi.csproj" />
@@ -131,16 +122,38 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1766509671832</updated>
-      <workItem from="1766509672619" duration="8924000" />
+      <workItem from="1766509672619" duration="9283000" />
+      <workItem from="1766519297280" duration="452000" />
+      <workItem from="1766565709157" duration="646000" />
+      <workItem from="1766582203923" duration="1162000" />
+      <workItem from="1766673645145" duration="677000" />
+      <workItem from="1766747878467" duration="1531000" />
+      <workItem from="1766754740287" duration="1156000" />
+      <workItem from="1766756502525" duration="49000" />
+      <workItem from="1766759174300" duration="684000" />
+      <workItem from="1766829374301" duration="1777000" />
+      <workItem from="1767012057994" duration="2094000" />
     </task>
+    <task id="LOCAL-00001" summary="commit">
+      <option name="closed" value="true" />
+      <created>1766518955050</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1766518955050</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
+  <component name="UnityCheckinConfiguration" checkUnsavedScenes="true" />
   <component name="UnityProjectConfiguration" hasMinimizedUI="false" />
   <component name="VcsManagerConfiguration">
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
+    <MESSAGE value="commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="commit" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

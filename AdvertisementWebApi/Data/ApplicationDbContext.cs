@@ -5,9 +5,9 @@ using Microsoft.EntityFrameworkCore;
 
 namespace AdvertisementWebApi.Data;
 
-public class DataContext : IdentityDbContext<User, IdentityRole<int>, int>
+public class ApplicationDbContext : IdentityDbContext<User, IdentityRole<int>, int>
 {
-    public DataContext(DbContextOptions<DataContext> options) : base(options) { }
+    public ApplicationDbContext(DbContextOptions<ApplicationDbContext> options) : base(options) { }
 
     public DbSet<Advertisement> Advertisements { get; set; }
     public DbSet<Category> Categories { get; set; }

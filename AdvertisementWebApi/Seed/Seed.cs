@@ -7,11 +7,11 @@ namespace AdvertisementWebApi.Seed;
 
 public class Seed
 {
-    private readonly DataContext _context;
+    private readonly ApplicationDbContext _context;
     private readonly UserManager<User> _userManager;
     private readonly RoleManager<IdentityRole<int>> _roleManager;
 
-    public Seed(DataContext context, UserManager<User> userManager, RoleManager<IdentityRole<int>> roleManager)
+    public Seed(ApplicationDbContext context, UserManager<User> userManager, RoleManager<IdentityRole<int>> roleManager)
     {
         _context = context;
         _userManager = userManager;
